@@ -1,0 +1,35 @@
+.h{
+    background-color:rgb(31, 31, 31);
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 30px;
+    align-items: center;
+background-size: cover;
+    color: white;
+}
+
+.nav{
+    display: flex;
+    gap: 20px;
+
+}
+
+
+.h ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.h ul li a{
+    text-decoration: none;
+    color: black;
+font-size: large;
+     color: white;
+}
+
+.h ul li a:hover{
+    text-decoration: none;
+    color: rgb(189, 210, 139);
+    font-weight: bold;
+}
